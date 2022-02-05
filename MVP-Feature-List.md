@@ -10,13 +10,13 @@ Flairbnb, an Airbnb clone, allows users to rent their homes to people seeking ac
 
 ## 2. Hosting on Heroku
 
-## 3. Listings (Create Read Update Delete Listings)
+## 3. Listings (CRUD Listings)
 * Users can sign up, login, log out,
 
-## 4. Bookings (Create Read Update Delete Listings)
+## 4. Bookings (CRUD Listings)
 * Users can sign up, login, log out,
 
-## 5. Reviews (Create Read Update Delete Listings)
+## 5. Reviews (CRUD Listings)
 * Users can sign up, login, log out,
 
 ## 6. Production README
