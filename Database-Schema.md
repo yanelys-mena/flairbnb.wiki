@@ -34,3 +34,25 @@
 | url        | varchar    | not null      |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
+
+
+## Bookings
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key, increment |
+| userId        | integer    | not null      |
+| listingId        | integer    | not null      |
+| startDate        | datetime | not null      |
+| endDate        | datetime | not null      |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+## Reviews
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key, increment |
+| userId        | integer    | not null      |
+| listingId        | integer    | not null      |
+| review        | text    | not null      |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
