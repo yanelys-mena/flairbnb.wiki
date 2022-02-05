@@ -25,6 +25,8 @@
 | price | decimal    | not null              |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
+* `userId` references `Users` table
+
 
 ## Images
 | column          | data type | details               |
@@ -34,6 +36,7 @@
 | url        | varchar    | not null      |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
+* `listingId` references `Listings` table
 
 
 ## Bookings
@@ -46,6 +49,8 @@
 | endDate        | datetime | not null      |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
+* `userId` references `Users` table
+* `listingId` references `Listings` table
 
 ## Reviews
 | column          | data type | details               |
@@ -56,3 +61,5 @@
 | review        | text    | not null      |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
+* `userId` references `Users` table
+* `listingId` references `Listings` table
