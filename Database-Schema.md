@@ -1,1 +1,1 @@
-![](https://www.flickr.com/photos/194804654@N07/51863534370/in/dateposted-public/%22%20title=%22flairbnb%22%3E%3Cimg%20src=%22https://live.staticflickr.com/65535/51863534370_dd49a9ba51_b.jpg)
+![](https://live.staticflickr.com/65535/51863534370_dd49a9ba51_b.jpg)
