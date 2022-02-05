@@ -4,9 +4,8 @@ Flairbnb, an Airbnb clone, allows users to rent their homes to people seeking ac
 ## 1. Signup, Login, Demo Login, Logout
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like Create Listings, Create Reviews, and Book an accommodation).
-* Logged in users are directed to their profile page which displays their fauxtweets.
-* Logged out users are directed to a page displaying several recent fauxtweets.
+* Users can't use certain features without logging in (like CRUD Listings, CRUD Reviews, and CRUD Bookings).
+* Logged in users are directed to the homepage which displays available listings and search bar.
 
 ## 2. Hosting on Heroku
 
