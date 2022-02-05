@@ -1,8 +1,7 @@
 ## MVP LIST
 Flairbnb, an Airbnb clone, allows users to rent their homes to people seeking accommodation in their area. Users have the ability to create multiple listings, book accommodations, and leave reviews.
 
-### 1. Signup, Login, Demo Login
-## 1. New account creation, log in, log out, guest/demo login
+## 1. Signup, Login, Demo Login
 * Users can sign up, login, log out,
 
 ### 2. Hosting on Heroku
