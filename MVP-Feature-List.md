@@ -25,4 +25,6 @@ Flairbnb, an Airbnb clone, allows users to rent their homes to people seeking ac
 * Users can sign up, login, log out,
 
 ## 7. Bonus Features
-* Users can sign up, login, log out,
+* Add geotagging for Location Input
+* Display homepage Listings based on user Location
+* Create Links to Articles to emulate real clone
