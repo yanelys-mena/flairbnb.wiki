@@ -14,7 +14,7 @@
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key, increment |
-| userId        | int    | not null, unique      |
+| userId        | int    | not null      |
 | name        | varchar    | not null      |
 | address        | varchar    | not null unique      |
 | city        | varchar    | not null      |
@@ -23,5 +23,14 @@
 | lat | decimal    | not null              |
 | lng | decimal    | not null              |
 | price | decimal    | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+## Images
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key, increment |
+| listingId        | integer    | not null      |
+| url        | varchar    | not null      |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
