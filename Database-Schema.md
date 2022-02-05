@@ -16,7 +16,7 @@
 | id              | integer   | not null, primary key, increment |
 | userId        | int    | not null      |
 | name        | varchar    | not null      |
-| address        | varchar    | not null unique      |
+| address        | varchar    | not null, unique      |
 | city        | varchar    | not null      |
 | state        | varchar    | not null      |
 | country        | varchar    | not null      |
