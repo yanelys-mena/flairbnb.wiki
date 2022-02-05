@@ -1,6 +1,6 @@
 ## MVP LIST
 
-### MVP List
+### Introduction
 
 ## 1. New account creation, log in, log out, guest/demo login
 * Users can sign up, login, log out,
