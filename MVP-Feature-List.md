@@ -11,7 +11,7 @@ Flairbnb, an Airbnb clone, allows users to rent their homes to people seeking ac
 
 ## 3. Listings 
 * Logged in users can create, read, edit, and delete their own listings. 
-* Logged out users can view bookings.
+* Logged out users can view listings.
 
 ## 4. Bookings 
 * Logged in users can create, read, edit, and delete their own bookings. 
@@ -22,7 +22,6 @@ Flairbnb, an Airbnb clone, allows users to rent their homes to people seeking ac
 * Logged out users can view reviews.
 
 ## 6. Production README
-* Users can sign up, login, log out,
 
 ## 7. Bonus Features
 * Search listings by Location, Check In, Check Out, Number of Guests
