@@ -1,4 +1,4 @@
-![](https://live.staticflickr.com/65535/51863534370_dd49a9ba51_b.jpg)
+![](https://live.staticflickr.com/65535/51876630385_fa41e6b629.jpg)
 
 ## Users
 | column          | data type | details               |
