@@ -15,6 +15,7 @@
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key, increment |
 | userId        | int    | not null      |
+| name     | varchar    | not null      |
 | listingType     | varchar    | not null      |
 | guests        | integer    | not null      |
 | beds        | integer    | not null      |
