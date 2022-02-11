@@ -1,5 +1,6 @@
 ## MVP LIST
-Flairbnb, an Airbnb clone, allows users to rent their homes to people seeking accommodation in their area. Users have the ability to create multiple listings, book accommodations, and leave reviews.
+ Flairbnb, an Airbnb clone, is an app that connects travelers to places they can stay. Hosts can view, create, edit, and delete their listings. Travelers can reserve a place and edit or cancel their bookings. After their stay, guests have the ability to create, read, edit, and delete a review and rating. 
+
 
 ## 1. Signup, Login, Demo Login, Logout
 * Users can sign up, log in, and log out.
