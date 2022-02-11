@@ -15,7 +15,12 @@
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key, increment |
 | userId        | int    | not null      |
-| name        | varchar    | not null      |
+| listingType     | varchar    | not null      |
+| guests        | integer    | not null      |
+| beds        | varchar    | not null      |
+| bedrooms        | varchar    | not null      |
+| bathrooms        | varchar    | not null      |
+| description        | varchar    | not null, unique      |
 | address        | varchar    | not null, unique      |
 | city        | varchar    | not null      |
 | state        | varchar    | not null      |
