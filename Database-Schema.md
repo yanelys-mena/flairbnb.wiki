@@ -17,9 +17,9 @@
 | userId        | int    | not null      |
 | listingType     | varchar    | not null      |
 | guests        | integer    | not null      |
-| beds        | varchar    | not null      |
-| bedrooms        | varchar    | not null      |
-| bathrooms        | varchar    | not null      |
+| beds        | integer    | not null      |
+| bedrooms        | integer    | not null      |
+| bathrooms        | integer    | not null      |
 | description        | varchar    | not null, unique      |
 | address        | varchar    | not null, unique      |
 | city        | varchar    | not null      |
